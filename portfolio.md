@@ -19,7 +19,7 @@ permalink: /portfolio/
       <span class="project-tag">ICA</span>
     </div>
     <div class="project-desc">
-      Implementation of <strong>OT-ICA</strong>, which measures non-Gaussianity by the squared Wasserstein distance to a standard Gaussian rather than by proxy contrast functions. Published at the TPM workshop at UAI 2026; evaluated on simulated data, EEG artifact removal, and econometric price discovery.
+      Implementation of <strong>OT-ICA</strong>, which measures non-Gaussianity by the squared Wasserstein distance to a standard Gaussian rather than by proxy contrast functions. Published at the TPM workshop at UAI 2026, with an extended version accepted at the AAAI 2027 main technical track; evaluated on simulated data, EEG artifact removal, and econometric price discovery.
       <br><br>
       <em>Supervisors: Dr. Simon Buchholz, Prof. Dr. Michel Besserve, Prof. Dr. Joachim Grammig</em>
     </div>

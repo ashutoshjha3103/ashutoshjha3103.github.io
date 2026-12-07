@@ -3,6 +3,13 @@
 #   date:  YYYY-MM-DD, rendered as "Sep 2026".
 #   text:  plain text; inline HTML such as <a> or <em> is allowed.
 
+- date: 2026-11-30
+  text: >-
+    An extended version of my master thesis and our TPM @ UAI 2026 workshop paper,
+    <em>Linear Independent Component Analysis via Optimal Transport</em>, was accepted at
+    the main technical track of the <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener noreferrer">41st AAAI Conference on Artificial Intelligence (AAAI-27)</a>.
+    Preprint on <a href="https://arxiv.org/abs/2607.14081" target="_blank" rel="noopener noreferrer">arXiv</a>.
+
 - date: 2026-09-01
   text: >-
     Started my PhD in Machine Learning. Advised by Prof. Dr. Michel Besserve at

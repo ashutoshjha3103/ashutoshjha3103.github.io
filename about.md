@@ -14,7 +14,7 @@ permalink: /about/
     Ashutosh is a PhD student in Machine Learning. Advised by Prof. Dr. Michel Besserve at Institute of AI, TU Braunschweig and Prof. Dr. Bernhard Schölkopf at Empirical Inference Lab, MPI-IS, Tübingen. His research develops machine learning methods for understanding complex systems, with a focus on causality, in particular causal and probabilistic representation learning.
   </p>
   <p>
-    He holds a Master of Science in Quantitative Data Science Methods from the Eberhard Karls University of Tübingen. His master's thesis, conducted at the Max Planck Institute for Intelligent Systems, applied optimal transport theory to linear Independent Component Analysis and resulted in a paper at the <a href="{{ '/publications/' | relative_url }}">TPM workshop at UAI 2026</a>. Prior to his graduate studies, he worked three years as a Software Engineer at HSBC (Global Cloud Economics). He has also completed an internship in the financial stability department of the Deutsche Bundesbank and an Erasmus Exchange at KU Leuven, where he focused on econometrics and machine learning.
+    He holds a Master of Science in Quantitative Data Science Methods from the Eberhard Karls University of Tübingen. His master's thesis, conducted at the Max Planck Institute for Intelligent Systems, applied optimal transport theory to linear Independent Component Analysis and resulted in a paper at the <a href="{{ '/publications/' | relative_url }}">TPM workshop at UAI 2026</a>, with an extended version accepted at the main technical track of <a href="{{ '/publications/' | relative_url }}">AAAI 2027</a>. Prior to his graduate studies, he worked three years as a Software Engineer at HSBC (Global Cloud Economics). He has also completed an internship in the financial stability department of the Deutsche Bundesbank and an Erasmus Exchange at KU Leuven, where he focused on econometrics and machine learning.
   </p>
 </div>
 
@@ -70,7 +70,7 @@ permalink: /about/
       <div class="org-name">Max Planck Institute for Intelligent Systems and University of Tuebingen</div>
       <span class="time-period">Completed 2026</span>
       <div class="description">
-        Applied <strong>Optimal Transport theory</strong> to linear Independent Component Analysis (ICA), introducing the OT-ICA algorithm. Resulted in a paper accepted at the <a href="{{ '/publications/' | relative_url }}">9th Workshop on Tractable Probabilistic Modeling at UAI 2026</a>.
+        Applied <strong>Optimal Transport theory</strong> to linear Independent Component Analysis (ICA), introducing the OT-ICA algorithm. Resulted in a paper accepted at the <a href="{{ '/publications/' | relative_url }}">9th Workshop on Tractable Probabilistic Modeling at UAI 2026</a>; an extended version was accepted at the main technical track of <a href="{{ '/publications/' | relative_url }}">AAAI 2027</a>.
         <br>
         <em>Supervisors: Dr. Simon Buchholz, Prof. Dr. Michel Besserve, Prof. Dr. Joachim Grammig</em>
       </div>
